@@ -1,6 +1,16 @@
 {
-  "count": 16,
+  "count": 17,
   "issues": [
+    {
+      "date": "2026-11-23",
+      "updatedAt": "2026-11-23T16:50:00+08:00",
+      "file": "2026-11-23.json",
+      "retro": false,
+      "items": 14,
+      "verified": 9,
+      "sources": 55,
+      "columns": 4
+    },
     {
       "date": "2026-11-16",
       "updatedAt": "2026-11-16T16:00:00+08:00",
