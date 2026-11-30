@@ -3,19 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Supply Chain AI Research — README Preview</title>
+<title>Supply Chain Portfolio — README Preview</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;background:#fff;color:#1f2328;line-height:1.6;-webkit-font-smoothing:antialiased}
-  /* ===== Hero ===== */
+  /* ===== Hero: same bilingual cover asset as both root README files ===== */
   .hero{position:relative;background:#f7f6f2;overflow:hidden;border-bottom:1px solid #dcd9d0}
-  .hero svg{display:block;width:100%;height:auto}
-  .hero-title{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;padding:0 32px;pointer-events:none}
-  .hero-title .eyebrow{color:#1a4fd6;font-family:"JetBrains Mono",ui-monospace,'SF Mono',monospace;font-size:clamp(10px,1.4vw,13px);letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
-  .hero-title .eyebrow::before,.hero-title .eyebrow::after{content:"";display:inline-block;width:24px;height:1.5px;background:#1a4fd6;vertical-align:middle}
-  .hero-title .eyebrow::before{margin-right:10px}
-  .hero-title .eyebrow::after{margin-left:10px}
-  .hero-title h1{color:#101418;font-family:"Inter",-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:clamp(24px,4.6vw,44px);font-weight:800;letter-spacing:-0.02em;line-height:1.15}
+  .hero img{display:block;width:100%;height:auto}
   /* ===== Language toggle ===== */
   .lang-toggle{position:absolute;top:16px;right:16px;z-index:10;display:flex;border:1px solid #d0d7de;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
   .lang-toggle button{border:none;background:transparent;padding:7px 14px;font-size:13px;font-weight:600;cursor:pointer;color:#656d76;transition:all .15s}
@@ -23,28 +17,25 @@
   .lang-toggle button:not(.active):hover{background:#f0f2f5;color:#1f2328}
   /* ===== README body (GitHub style) ===== */
   .readme{max-width:832px;margin:0 auto;padding:48px 24px 80px}
-  .readme h1{font-size:2em;font-weight:600;padding-bottom:.3em;border-bottom:1px solid #d0d7de;margin-bottom:16px}
   .readme h2{font-size:1.5em;font-weight:600;padding-bottom:.3em;border-bottom:1px solid #d0d7de;margin:40px 0 16px}
   .readme h3{font-size:1.2em;font-weight:600;margin:24px 0 12px}
   .readme p{margin-bottom:16px}
-  .readme blockquote{padding:0 16px;color:#656d76;border-left:.25em solid #d0d7de;margin-bottom:16px;font-size:1.05em}
-  .readme strong{font-weight:600}
   .readme a{color:#0969da;text-decoration:none}
   .readme a:hover{text-decoration:underline}
   .readme code{font-family:ui-monospace,'SF Mono',Consolas,monospace;font-size:85%;background:rgba(175,184,193,.2);padding:.2em .4em;border-radius:6px}
   .readme pre{background:#f6f8fa;padding:16px;border-radius:8px;overflow-x:auto;margin-bottom:16px;border:1px solid #d0d7de}
   .readme pre code{background:none;padding:0;font-size:85%;line-height:1.5}
   .readme ul{padding-left:28px;margin-bottom:16px}
-  .readme li{margin-bottom:6px}
-  .readme table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:.95em}
-  .readme th,.readme td{padding:8px 13px;border:1px solid #d0d7de;text-align:left}
+  .readme li{margin-bottom:8px}
+  .readme table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:.9em}
+  .readme th,.readme td{padding:8px 13px;border:1px solid #d0d7de;text-align:left;vertical-align:top}
   .readme th{background:#f6f8fa;font-weight:600}
   .readme tr:nth-child(even){background:#f6f8fa}
   /* badges */
   .badges{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:24px}
   .badge{display:inline-flex;align-items:center;height:20px;font-size:11px;font-family:sans-serif;border-radius:4px;overflow:hidden}
   .badge .bl{padding:0 5px;background:#555;color:#fff;height:100%;display:flex;align-items:center;font-weight:600}
-  .badge .bv{padding:0 5px;color:#fff;height:100%;display:flex;align-items:center}
+  .badge .bv{padding:0 5px;color:#fff;height:100%;display:flex;align-items:center;white-space:nowrap}
   /* feature cards */
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:8px 0 16px}
   .card{border:1px solid #d0d7de;border-radius:10px;padding:18px;transition:box-shadow .2s,transform .2s}
@@ -52,19 +43,24 @@
   .card .ico{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:12px}
   .card h3{margin:0 0 6px;font-size:1.05em}
   .card p{margin:0;font-size:.9em;color:#656d76}
+  /* spin-off app sections */
+  .app{padding-bottom:18px;margin-bottom:18px;border-bottom:1px dashed #d0d7de}
+  .app:last-of-type{border-bottom:none}
+  .app h3{margin:0 0 8px;font-size:1.12em;color:#101418}
+  .app p{margin-bottom:10px}
+  .app .sub{color:#57606a;font-style:italic}
   /* tree */
-  .tree{font-family:ui-monospace,monospace;font-size:85%;line-height:1.8;background:#f6f8fa;padding:16px;border-radius:8px;border:1px solid #d0d7de;margin-bottom:16px;overflow-x:auto}
+  .tree{font-family:ui-monospace,'SF Mono',Consolas,monospace;font-size:82%;line-height:1.8;background:#f6f8fa;padding:16px;border-radius:8px;border:1px solid #d0d7de;margin-bottom:16px;overflow-x:auto;white-space:pre}
   .tree .dir{color:#0969da;font-weight:600}
   .tree .file{color:#1f2328}
   .tree .cmt{color:#6e7781}
-  /* divider */
+  /* divider / footer */
   .hr{border:none;border-top:1px solid #d0d7de;margin:32px 0}
-  /* footer */
   .ftr{text-align:center;color:#656d76;font-size:.85em;padding:24px;border-top:1px solid #d0d7de}
+  .center{text-align:center;font-size:.9em;color:#656d76}
   .lang-zh{display:none}
   html[data-lang="zh"] .lang-en{display:none}
   html[data-lang="zh"] .lang-zh{display:block}
-  @media(prefers-reduced-motion:reduce){.hero svg animate{display:none}}
 </style>
 </head>
 <body>
@@ -75,69 +71,9 @@
   <button id="btnZh" onclick="setLang('zh')">中文</button>
 </div>
 
-<!-- ============ ANIMATED HERO BANNER ============ -->
+<!-- ============ BILINGUAL COVER (same asset as README.md / README.zh-cn.md) ============ -->
 <div class="hero">
-<svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Supply chain network visualization">
-  <defs>
-    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#1a4fd6" stop-opacity="0.10"/>
-      <stop offset="55%" stop-color="#1a4fd6" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#f7f6f2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="route1" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0%" stop-color="#1a4fd6"/><stop offset="100%" stop-color="#0e7a6d"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="280" fill="#f7f6f2"/>
-  <rect width="800" height="280" fill="url(#glow)"/>
-  <g stroke="#101418" stroke-opacity="0.05" stroke-width="0.5">
-    <line x1="0" y1="70" x2="800" y2="70"/><line x1="0" y1="140" x2="800" y2="140"/><line x1="0" y1="210" x2="800" y2="210"/>
-    <line x1="160" y1="0" x2="160" y2="280"/><line x1="320" y1="0" x2="320" y2="280"/><line x1="480" y1="0" x2="480" y2="280"/><line x1="640" y1="0" x2="640" y2="280"/>
-  </g>
-  <g transform="translate(400 140)">
-    <circle r="90" fill="none" stroke="#1a4fd6" stroke-opacity="0.16" stroke-width="1"/>
-    <ellipse rx="90" ry="45" fill="none" stroke="#1a4fd6" stroke-opacity="0.16" stroke-width="1"/>
-    <ellipse rx="90" ry="90" fill="none" stroke="#1a4fd6" stroke-opacity="0.10" stroke-width="1" transform="rotate(35)"/>
-    <ellipse rx="90" ry="90" fill="none" stroke="#1a4fd6" stroke-opacity="0.10" stroke-width="1" transform="rotate(65)"/>
-    <line x1="-90" y1="0" x2="90" y2="0" stroke="#1a4fd6" stroke-opacity="0.16"/>
-    <line x1="0" y1="-90" x2="0" y2="90" stroke="#1a4fd6" stroke-opacity="0.16"/>
-    <circle r="4" fill="#1a4fd6" fill-opacity="0.9"/>
-  </g>
-  <path d="M 70 46 Q 400 4 730 52" stroke="url(#route1)" stroke-width="2.5" fill="none" stroke-dasharray="10 7" stroke-opacity="0.9" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" from="0" to="-34" dur="1.2s" repeatCount="indefinite"/>
-  </path>
-  <path d="M 70 234 Q 400 280 730 226" stroke="#0e7a6d" stroke-width="2.5" fill="none" stroke-dasharray="10 7" stroke-opacity="0.9" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" from="0" to="-34" dur="1.6s" repeatCount="indefinite"/>
-  </path>
-  <path d="M 150 252 Q 400 272 650 252" stroke="#1a4fd6" stroke-width="1.5" fill="none" stroke-dasharray="3 7" stroke-opacity="0.3">
-    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="2.5s" repeatCount="indefinite"/>
-  </path>
-  <g transform="translate(70 46)">
-    <circle r="10" fill="#1a4fd6" fill-opacity="0.18"><animate attributeName="r" values="10;26;10" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite"/></circle>
-    <circle r="8" fill="#1a4fd6" stroke="#fff" stroke-width="2"/>
-  </g>
-  <g transform="translate(730 52)">
-    <circle r="10" fill="#1a4fd6" fill-opacity="0.18"><animate attributeName="r" values="10;26;10" dur="2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0.7" dur="2s" begin="0.6s" repeatCount="indefinite"/></circle>
-    <circle r="8" fill="#1a4fd6" stroke="#fff" stroke-width="2"/>
-  </g>
-  <g transform="translate(70 234)">
-    <circle r="8" fill="#0e7a6d" fill-opacity="0.18"><animate attributeName="r" values="8;22;8" dur="2.4s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
-    <circle r="6" fill="#0e7a6d" stroke="#fff" stroke-width="2"/>
-  </g>
-  <g transform="translate(730 226)">
-    <circle r="8" fill="#0e7a6d" fill-opacity="0.18"><animate attributeName="r" values="8;22;8" dur="2.4s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0.7" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
-    <circle r="6" fill="#0e7a6d" stroke="#fff" stroke-width="2"/>
-  </g>
-  <circle cx="280" cy="60" r="2" fill="#1a4fd6"><animate attributeName="cy" values="60;50;60" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.7;0.25" dur="3s" repeatCount="indefinite"/></circle>
-  <circle cx="520" cy="220" r="2" fill="#0e7a6d"><animate attributeName="cy" values="220;210;220" dur="3.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.7;0.25" dur="3.5s" repeatCount="indefinite"/></circle>
-  <circle cx="350" cy="240" r="1.5" fill="#101418"><animate attributeName="opacity" values="0.15;0.5;0.15" dur="2.8s" repeatCount="indefinite"/></circle>
-</svg>
-<div class="hero-title">
-  <div class="eyebrow lang-en">AI-DRIVEN GLOBAL SUPPLY CHAIN RESEARCH</div>
-  <div class="eyebrow lang-zh">AI 驱动 · 全球供应链洞察研究</div>
-  <h1 class="lang-en">Supply Chain Intelligence,<br>Through Multiple AI Models</h1>
-  <h1 class="lang-zh">多模型视角下的<br>全球供应链智能洞察</h1>
-</div>
+  <img src="assets/readme/hero-bilingual.svg" alt="Supply Chain Intelligence — one brief, six AI perspectives, Weekly Radar and five spin-off apps / 全球供应链多模型洞察：同一命题、六种独立 AI 视角、每周雷达与五个衍生应用">
 </div>
 
 <!-- ============ README BODY ============ -->
@@ -145,152 +81,238 @@
 
 <!-- ===== EN ===== -->
 <div class="lang-en">
+<p><strong><a href="README.zh-cn.md">中文版 README</a> · <a href="assets/readme/hero-bilingual.svg">Bilingual Cover</a></strong></p>
 <p>A continuously updated portfolio of AI multi-model supply-chain research: collecting and comparing independent outputs from different models and agents on the same brief, while tracking global supply-chain shifts in real time.</p>
 <div class="badges">
-  <span class="badge"><span class="bl">reports</span><span class="bv" style="background:#1a4fd6">5</span></span>
-  <span class="badge"><span class="bl">spin-off app</span><span class="bv" style="background:#0e7a6d">1</span></span>
+  <span class="badge"><span class="bl">reports</span><span class="bv" style="background:#1a4fd6">6</span></span>
+  <span class="badge"><span class="bl">spin-off apps</span><span class="bv" style="background:#0e7a6d">5</span></span>
   <span class="badge"><span class="bl">data sources</span><span class="bv" style="background:#0969da">25+</span></span>
-  <span class="badge"><span class="bl">license</span><span class="bv" style="background:#1a7f37">MIT</span></span>
-  <span class="badge"><span class="bl">window</span><span class="bv" style="background:#656d76">2026 H1</span></span>
+  <span class="badge"><span class="bl">license</span><span class="bv" style="background:#1a7f37">CC BY-NC-ND 4.0</span></span>
+  <span class="badge"><span class="bl">window</span><span class="bv" style="background:#656d76">2026 Q3</span></span>
 </div>
 <h2>📊 About</h2>
-<p>This repository hosts a portfolio website that places five AI-generated supply-chain research reports side by side — each produced by a different model or agent working independently on the <strong>same research brief</strong>. The goal is to see how different AI minds approach the same question: what they emphasize, what they miss, and where they agree.</p>
-<p>Alongside the reports, the site includes a <strong>daily supply-chain radar</strong> (cross-verified news, research, and trends) and a spin-off application — <a href="#velocortex">VeloCortex Maritime</a> — that turns the research findings into a runnable container-tracking command center.</p>
+<p>This repository hosts a portfolio website that places six AI-generated supply-chain research reports side by side — each produced by a different model or agent working independently on the <strong>same research brief</strong>. The goal is to see how different AI minds approach the same question: what they emphasize, what they miss, and where they agree.</p>
+<p>Alongside the reports, the site includes a <strong>weekly supply-chain radar</strong> (cross-verified news, research, and trends) and <strong>five spin-off applications</strong> — <a href="#velocortex-maritime">VeloCortex Maritime</a>, <a href="#tarifflens">TariffLens</a>, <a href="#ipw">Integrated Planning Workbench</a>, <a href="#icd">Inventory Control Desk</a> and <a href="#flowlens">FLOWLENS</a> — that turn the research findings into runnable product prototypes, from S&amp;OP planning through inventory execution to order-to-delivery attribution.</p>
 <h2>✨ Features</h2>
 <div class="cards">
-  <div class="card"><div class="ico" style="background:rgba(224,86,86,.12);color:#e05656">📡</div><h3>Live Radar</h3><p>Daily, cross-verified intelligence on shipping rates, tariffs, and supply-chain events — every item links to its original source.</p></div>
-  <div class="card"><div class="ico" style="background:rgba(91,140,255,.12);color:#5b8cff">🔀</div><h3>Multi-Model Comparison</h3><p>Same brief, four independent AI tools. A horizontal comparison matrix highlights each model's lens, data sources, and signature trait.</p></div>
-  <div class="card"><div class="ico" style="background:rgba(53,194,176,.12);color:#0e7a6d">🔓</div><h3>Fully Open</h3><p>All six source repos are on GitHub. Every claim traces to a primary source — no fabrication, no silent data swaps.</p></div>
+  <div class="card"><div class="ico" style="background:rgba(224,86,86,.12);color:#e05656">📡</div><h3>Live Radar</h3><p>Weekly, cross-verified intelligence on shipping rates, tariffs, and supply-chain events — every item links to its original source.</p></div>
+  <div class="card"><div class="ico" style="background:rgba(91,140,255,.12);color:#5b8cff">🔀</div><h3>Multi-Model Comparison</h3><p>Same brief, six independent AI tools. A horizontal comparison matrix highlights each model's lens, data sources, and signature trait.</p></div>
+  <div class="card"><div class="ico" style="background:rgba(53,194,176,.12);color:#0e7a6d">🔓</div><h3>Fully Open</h3><p>Every report, the radar and all five spin-off apps are inspectable: source repos on GitHub, every claim traces to a primary source — no fabrication, no silent data swaps.</p></div>
 </div>
 <h2>🔬 The Research Portfolio</h2>
-<p>Five reports, five AI minds, one brief. Each report is a self-contained, renderable HTML dashboard you can open in a new tab.</p>
+<p>Six reports, six AI minds, one brief. Each report is a self-contained, renderable HTML dashboard you can open in a new tab.</p>
 <table>
-  <thead><tr><th>Report</th><th>Model · Toolchain</th><th>Research Persona</th><th>Signature Trait</th></tr></thead>
+  <thead><tr><th>Report</th><th>Model · Toolchain</th><th>Role</th><th>Signature Trait</th></tr></thead>
   <tbody>
-    <tr><td><strong>Cursor × Grok</strong></td><td>Cursor Agent + Canvas</td><td>The Periodical Editor</td><td>Journal-style decision support — same 5 questions every edition, directly comparable across issues.</td></tr>
-    <tr><td><strong>Kimi Agent</strong></td><td>Kimi Agent</td><td>The Investigative Journalist</td><td>Live market quotes + 24 tier-classified citations; explicitly labels fallback snapshots when feeds are down.</td></tr>
-    <tr><td><strong>WorkBuddy</strong></td><td>WorkBuddy Agent</td><td>The Industry Analyst</td><td>Sticky 3-axis control bar (lens / window / language); every KPI and chart updates instantly.</td></tr>
-    <tr><td><strong>Gemini</strong></td><td>Gemini 2.5 Flash + Search Grounding</td><td>The Resident Research Assistant</td><td>Full-stack workbench with AI Q&amp;A that re-grounds to the selected reporting window; keys stay server-side.</td></tr>
+    <tr><td><strong>Cursor × Grok</strong></td><td>Grok 4.5 High Fast · Cursor Agent + Canvas</td><td>The Archivist-Editor</td><td>Journal-style decision support — same 5 questions every edition, directly comparable across issues.</td></tr>
+    <tr><td><strong>Kimi Agent</strong></td><td>Kimi K3 Deep Research · Kimi Agent</td><td>The Feature Writer</td><td>Live market quotes + 24 tier-classified citations; explicitly labels fallback snapshots when feeds are down.</td></tr>
+    <tr><td><strong>WorkBuddy</strong></td><td>Deepseek-V4-Pro · WorkBuddy Agent</td><td>The Research Controller</td><td>Sticky 3-axis control bar (lens / window / language); every KPI and chart updates instantly.</td></tr>
+    <tr><td><strong>Gemini</strong></td><td>Gemini 3.8 Flash · Search Grounding</td><td>The Strategic Intelligence Officer</td><td>Full-stack workbench with AI Q&amp;A that re-grounds to the selected reporting window; keys stay server-side.</td></tr>
+    <tr><td><strong>Codex</strong></td><td>GPT-6 Astra · OpenAI Codex</td><td>The Time-Window Guardian</td><td>States its temporal rules up front: flows aggregate but stocks don't, half-year ratios are not quarter averages, missing values are left blank rather than zero.</td></tr>
+    <tr><td><strong>Claude Code</strong></td><td>Opus 5.5 · Claude Code</td><td>The Manifest Proofreader</td><td>The only report with a dedicated state for "not yet published": gaps read "Pending" rather than being estimated, and quarterly values derived from cumulative totals are marked "derived".</td></tr>
   </tbody>
 </table>
-<h2 id="velocortex">🚢 VeloCortex Maritime — Spin-off App</h2>
-<p>Where the research ends, the product begins. <strong>VeloCortex Maritime</strong> is a global container-tracking command center built from the pain points that surfaced across all five reports — visibility gaps, demurrage-risk blind spots, and cold-chain failures.</p>
-<p>Features: live AIS vessel tracking, port-congestion heatmaps, demurrage-risk prediction, cold-chain telemetry, and SheetJS export. Built with React 19 + Express, powered by Gemini AI inference on IoT telemetry.</p>
+<h2 id="apps">🚢 Spin-off Apps</h2>
+<div class="app">
+  <h3 id="velocortex-maritime">VeloCortex Maritime</h3>
+  <p>Where the research ends, the product begins. <strong>VeloCortex Maritime</strong> is a global container-tracking command center built from the pain points that surfaced across all six reports — visibility gaps, demurrage-risk blind spots, and cold-chain failures.</p>
+  <p>Features: live AIS vessel tracking, port-congestion heatmaps, demurrage-risk prediction, cold-chain telemetry, and SheetJS export. Built with React 19 + Express, powered by Gemini AI inference on IoT telemetry.</p>
+</div>
+<div class="app">
+  <h3 id="tarifflens">TariffLens</h3>
+  <p class="sub">Tariff &amp; Trade-Compliance Reference.</p>
+  <p>A browser-based reference desk for US import tariffs, born from the same findings: how to look up a rate, how to flag ADD/CVD, and why a textual cross-reference never yields a number. It enforces three hard red lines — no automatic classification, never output a number for a textual cross-reference, and a strict three-tier data separation (snapshot rates / live bulletins / offline demo), with every tier boundary labelled.</p>
+  <p>Features: L1 snapshot (USITC HTS 2026 rev.9 + Chapter 99), L2 live Federal Register pull with local-snapshot fallback, a data-age indicator that flags stale snapshots (14+ days) in vermilion, and a collapsed reference estimate that refuses to convert specific/compound rates. Pure static site — no build, no server.</p>
+</div>
+<div class="app">
+  <h3 id="ipw">Integrated Planning Workbench</h3>
+  <p class="sub">S&amp;OP, forecasting and category action planning.</p>
+  <p>A browser-native decision prototype for demand planners and category managers: a forecasting arena, a PSI decision desk and a category action board all share one business scope and one public retail sample (Mendeley, CC BY 4.0). Seven forecasting models compete on a fixed 56/28-day split with no tuning; PSI scenarios compare 90/95/98% safety-stock assumptions; the category board ranks by ABC–XYZ and records human decisions. Exports are marked <code>DEMO_ACTION_NOT_ORDER</code> — a review list, not a purchase order.</p>
+  <p>Features: JSON + ES modules over HTTP (no build, no account, no API key), source-file SHA-256 verification, per-day P/S/I drill-down, a synthetic teaching case with deliberately negative results, and explicit "not provided" labels where the public sample lacks stock, PO/ETA or promotions. Hosted in this repository at <code>docs/reports/integrated-planning-workbench/</code>.</p>
+</div>
+<div class="app">
+  <h3 id="icd">Inventory Control Desk</h3>
+  <p class="sub">Inventory control execution.</p>
+  <p>The execution-layer counterpart to the planning workbench: purchase orders, in-transit, on-hand, alerts, replenishment, batch aging and E&amp;O all read from one inventory snapshot and one metric engine. Built from UCI Online Retail (id=352, CC BY 4.0) — 541,909 real transactions replayed into a 120-SKU / 52-week ledger. Real and derived fields are registered separately, and every suggested quantity is labelled a demo derivation, not a purchase order.</p>
+  <p>Features: 12 views; SS / ROP with both demand and lead-time variance, empirical LTD quantiles for intermittent demand; an ABC×XYZ service-level matrix; supplier OTD rolling updates to L and σ_L; FIFO batch aging; E&amp;O gross / provision / net; source, dataset and rule SHA-256 fingerprints recomputed in the browser; 14 limits and 4 red lines always visible. Standalone repo <a href="https://github.com/SummerPapaya/inventory-control-desk">SummerPapaya/inventory-control-desk</a>, live at <code>summercommences.com/inventory-control-desk/</code>, MIT + NOTICE.</p>
+</div>
+<div class="app">
+  <h3 id="flowlens">FLOWLENS</h3>
+  <p class="sub">Order-to-delivery analytics.</p>
+  <p>A reusable analysis desk over 99,441 real Olist orders: nine relational tables joined into one order-level fact table, splitting the promise-to-delivery cycle into four stages and separating on-time rate into promise buffer versus actual fulfilment. All metrics are re-aggregated in the browser — no external requests, no LLM, no claim of real-time data.</p>
+  <p>Features: Wilson 95% lower-bound anomaly screening with a minimum sample size, promise-window what-if scenarios, delay Pareto attribution, 409 seller-state → customer-state lanes, 43 checkable investigation tasks (significant lanes, data-quality gaps and SCOR playbooks) with CSV / print export, and 15 limits expanded by default. The headline 93.22% on-time rate is mostly a loose 24-day promise buffer rather than operational excellence: tightening the promise to 7 days drops it to 31.81%. Hosted in this repository at <code>docs/reports/flowlens/</code>.</p>
+</div>
 <h2>🚀 Quick Start</h2>
 <p>Clone the portfolio site and serve it locally — no build step required:</p>
 <pre><code># Clone this repository
 git clone https://github.com/SummerPapaya/supply-chain-portfolio.git
-cd supply-chain-portfolio/site
+cd supply-chain-portfolio
 
-# Serve the static site
-python3 -m http.server 8000
+# Serve the static site (the site lives under docs/)
+python3 -m http.server 8000 --directory docs
 
 # Open in your browser
 # → http://localhost:8000</code></pre>
-<p>Each report's dashboard lives under <code>reports/</code> and opens in a new tab from the portfolio homepage.</p>
+<p>Each report's dashboard lives under <code>docs/reports/&lt;name&gt;/</code> and opens in a new tab from the portfolio homepage. The five self-contained single-file reports (cursorgrok / kimiagent / workbuddy / codex / claudecode) work fully offline; the React-built Gemini report, the VeloCortex spin-off, <strong>Integrated Planning Workbench</strong> and <strong>FLOWLENS</strong> need a local server (JSON / fact-table loads). <strong>TariffLens</strong> and <strong>Inventory Control Desk</strong> are separate fully static sites deployed at <code>summercommences.com/tarifflens/</code> and <code>summercommences.com/inventory-control-desk/</code>; the homepage links out to both instead of keeping a second copy in this repository.</p>
 <h2>📁 Project Structure</h2>
-<div class="tree">
-<span class="dir">site/</span>
-├── <span class="file">index.html</span>              <span class="cmt"># Portfolio homepage (hero, radar, comparison, cards)</span>
-├── <span class="file">radar-data.json</span>         <span class="cmt"># Daily radar data (embedded snapshot + override source)</span>
-├── <span class="dir">reports/</span>
-│   ├── <span class="dir">cursorgrok/</span>           <span class="cmt"># Cursor × Grok — static HTML dashboard</span>
-│   ├── <span class="dir">kimiagent/</span>            <span class="cmt"># Kimi Agent — single-file HTML + D3.js</span>
-│   ├── <span class="dir">workbuddy/</span>            <span class="cmt"># WorkBuddy — single-page HTML + Chart.js</span>
-│   ├── <span class="dir">gemini/</span>               <span class="cmt"># Gemini — React 19 build (static)</span>
-│   └── <span class="dir">velocortex/</span>           <span class="cmt"># VeloCortex Maritime — React 19 build (static)</span>
-├── <span class="file">.gitignore</span>
-└── <span class="file">README.md</span>
-</div>
+<div class="tree"><span class="dir">docs/</span>                        <span class="cmt"># GitHub Pages site root</span>
+├── index.html               <span class="cmt"># Portfolio homepage (hero, radar, comparison, cards)</span>
+├── radar-data.json          <span class="cmt"># Weekly radar data (embedded snapshot + override source)</span>
+├── reports/
+│   ├── cursorgrok/          <span class="cmt"># Cursor × Grok — static HTML dashboard</span>
+│   ├── kimiagent/           <span class="cmt"># Kimi Agent — single-file HTML + D3.js</span>
+│   ├── workbuddy/           <span class="cmt"># WorkBuddy — single-page HTML + Chart.js</span>
+│   ├── codex/               <span class="cmt"># Codex — offline bilingual HTML + hand-rolled SVG</span>
+│   ├── claudecode/          <span class="cmt"># Claude Code — single-file bilingual HTML, Pending/derived discipline</span>
+│   ├── gemini/              <span class="cmt"># Gemini — React 19 build (static)</span>
+│   ├── velocortex/          <span class="cmt"># VeloCortex Maritime — React 19 build (static)</span>
+│   ├── integrated-planning-workbench/  <span class="cmt"># IPW — forecast / PSI / category actions</span>
+│   └── flowlens/            <span class="cmt"># FLOWLENS — Olist fact table, in-browser aggregation</span>
+│                            <span class="cmt"># (TariffLens → SummerPapaya/tarifflens; Inventory Control Desk →</span>
+│                            <span class="cmt">#  SummerPapaya/inventory-control-desk. Both linked out, no local copy.)</span>
+├── learning/                <span class="cmt"># Embedded CSCP &amp; Six Sigma knowledge graphs</span>
+└── assets/                  <span class="cmt"># Hero SVGs, card curtain previews</span>
+
+scripts/                     <span class="cmt"># Radar data refresh + Feishu auto-AI entry</span>
+assets/                      <span class="cmt"># README hero SVGs (used at repo root)</span>
+README.md / README.zh-cn.md  <span class="cmt"># Bilingual portfolio documentation</span>
+README-preview.html          <span class="cmt"># Standalone HTML preview of this README</span></div>
 <h2>🛠 Tech Stack</h2>
 <ul>
   <li><strong>Portfolio site</strong> — Vanilla HTML/CSS/JS, zero dependencies, zero build step</li>
-  <li><strong>Cursor × Grok / Kimi / WorkBuddy reports</strong> — Self-contained single-file HTML</li>
+  <li><strong>Cursor × Grok / Kimi / WorkBuddy / Codex / Claude Code reports</strong> — Self-contained single-file HTML</li>
   <li><strong>Gemini / VeloCortex apps</strong> — React 19 + Vite, built to static assets</li>
-  <li><strong>Data sources</strong> — GSCPI, Drewry WCI, SCFI, WTO, NY Fed, UNCTAD, China Customs, and more (25+ institutions)</li>
+  <li><strong>TariffLens app</strong> — Vanilla HTML/CSS/JS, zero dependencies, zero build (separate repo: SummerPapaya/tarifflens)</li>
+  <li><strong>Integrated Planning Workbench / FLOWLENS apps</strong> — Vanilla HTML/CSS/JS, in-browser aggregation, zero build (under <code>docs/reports/</code>)</li>
+  <li><strong>Inventory Control Desk app</strong> — Vanilla HTML/CSS/JS + single metric engine, 12 views (separate repo: SummerPapaya/inventory-control-desk, MIT + NOTICE)</li>
+  <li><strong>Data sources</strong> — GSCPI, Drewry WCI, SCFI, WTO, NY Fed, UNCTAD, China Customs, IATA, MIIT, NBS, SEMI, ACEA, and more (25+ institutions)</li>
 </ul>
 <h2>📄 License</h2>
-<p>MIT License — see <code>LICENSE</code> for details. Report content is sourced from public reporting; refer to original citations for each data point.</p>
+<p><strong>© 2026 SummerPapaya (Summer Li)</strong> — <a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a>.</p>
+<p>Original portfolio content (site design, code, radar compilation, analysis and visualisations) is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>: attribution required, no commercial use, no derivatives. See <code>LICENSE</code>. Third-party material and individual report pages keep their own licences — see <code>NOTICE</code>; those local licences take precedence for the material they cover. Radar items come from public reporting; refer to the original citation attached to each item.</p>
 <hr class="hr">
-<p align="center"><em>Built as a living experiment: one brief, four AI minds, one open portfolio.</em><br><a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a></p>
+<p class="center"><em>Built as a living experiment: one brief, six AI minds, one open portfolio.</em><br><a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a> · © 2026 SummerPapaya (Summer Li) · CC BY-NC-ND 4.0</p>
 </div>
 
 <!-- ===== ZH ===== -->
 <div class="lang-zh">
+<p><strong><a href="README.md">English README</a> · <a href="assets/readme/hero-bilingual.svg">中英双语封面</a></strong></p>
 <p>一个持续更新的 AI 多模型供应链研究作品集：在相同的调研命题下，收集并对比不同模型与智能体各自独立产出的结果，同时实时追踪全球供应链的动态变化。</p>
 <div class="badges">
-  <span class="badge"><span class="bl">reports</span><span class="bv" style="background:#1a4fd6">5</span></span>
-  <span class="badge"><span class="bl">衍生应用</span><span class="bv" style="background:#0e7a6d">1</span></span>
+  <span class="badge"><span class="bl">reports</span><span class="bv" style="background:#1a4fd6">6</span></span>
+  <span class="badge"><span class="bl">衍生应用</span><span class="bv" style="background:#0e7a6d">5</span></span>
   <span class="badge"><span class="bl">数据来源</span><span class="bv" style="background:#0969da">25+</span></span>
-  <span class="badge"><span class="bl">license</span><span class="bv" style="background:#1a7f37">MIT</span></span>
-  <span class="badge"><span class="bl">window</span><span class="bv" style="background:#656d76">2026 H1</span></span>
+  <span class="badge"><span class="bl">license</span><span class="bv" style="background:#1a7f37">CC BY-NC-ND 4.0</span></span>
+  <span class="badge"><span class="bl">window</span><span class="bv" style="background:#656d76">2026 Q3</span></span>
 </div>
 <h2>📊 项目简介</h2>
-<p>这个仓库托管了一个作品集网站，将四份由 AI 生成的供应链研究报告并排展示——每份报告都由不同的模型或智能体，在<strong>同一个调研命题</strong>下独立产出。我们的目标，是观察不同的 AI "思维"如何回答同一个问题：它们各自强调什么、忽略了什么、又在何处达成共识。</p>
-<p>除了报告本身，网站还包含一个<strong>每日供应链雷达</strong>（交叉验证的新闻、研究与趋势），以及一个衍生应用——<a href="#velocortex">VeloCortex Maritime</a>——将研究发现转化为一个可运行的集装箱追踪指挥中心。</p>
+<p>这个仓库托管了一个作品集网站，将六份由 AI 生成的供应链研究报告并排展示——每份报告都由不同的模型或智能体，在<strong>同一个调研命题</strong>下独立产出。我们的目标，是观察不同的 AI「思维」如何回答同一个问题：它们各自强调什么、忽略了什么、又在何处达成共识。</p>
+<p>除了报告本身，网站还包含一个<strong>每周供应链雷达</strong>（交叉验证的新闻、研究与趋势），以及<strong>五个衍生应用</strong>——<a href="#velocortex-maritime-zh">VeloCortex Maritime</a>、<a href="#tarifflens-zh">TariffLens</a>、<a href="#ipw-zh">计划与品类决策工作台</a>、<a href="#icd-zh">库存控制台</a> 与 <a href="#flowlens-zh">履约与承诺归因台</a>——把研究发现转化为可运行的产品原型，覆盖从 S&amp;OP 计划、库存执行到履约归因的完整链路。</p>
 <h2>✨ 核心特性</h2>
 <div class="cards">
-  <div class="card"><div class="ico" style="background:rgba(224,86,86,.12);color:#e05656">📡</div><h3>实时雷达</h3><p>每日更新、经过交叉验证的情报：覆盖运价、关税与供应链事件——每条信息都链接到原始来源。</p></div>
-  <div class="card"><div class="ico" style="background:rgba(91,140,255,.12);color:#5b8cff">🔀</div><h3>多模型对比</h3><p>同一命题，四款独立 AI 工具。横向对比矩阵清晰呈现每个模型的视角、数据来源与标志性特征。</p></div>
-  <div class="card"><div class="ico" style="background:rgba(53,194,176,.12);color:#0e7a6d">🔓</div><h3>完全开放</h3><p>全部五个源仓库均托管于 GitHub。每一个论断都可追溯到一手来源——不虚构、不暗箱替换数据。</p></div>
+  <div class="card"><div class="ico" style="background:rgba(224,86,86,.12);color:#e05656">📡</div><h3>实时雷达</h3><p>每周更新、经过交叉验证的情报：覆盖运价、关税与供应链事件——每条信息都链接到原始来源。</p></div>
+  <div class="card"><div class="ico" style="background:rgba(91,140,255,.12);color:#5b8cff">🔀</div><h3>多模型对比</h3><p>同一命题，六款独立 AI 工具。横向对比矩阵清晰呈现每个模型的视角、数据来源与标志性特征。</p></div>
+  <div class="card"><div class="ico" style="background:rgba(53,194,176,.12);color:#0e7a6d">🔓</div><h3>完全开放</h3><p>报告、雷达与五个衍生应用均可查阅：源码仓库托管于 GitHub，每一个论断都可追溯到一手来源——不虚构、不暗箱替换数据。</p></div>
 </div>
 <h2>🔬 研究报告作品集</h2>
-<p>四份报告，四种 AI 思维，一个命题。每份报告都是一个自包含、可渲染的 HTML 仪表盘，可在新标签页中打开。</p>
+<p>六份报告，六种 AI 思维，一个命题。每份报告都是一个自包含、可渲染的 HTML 仪表盘，可在新标签页中打开。</p>
 <table>
-  <thead><tr><th>报告</th><th>模型 · 工具链</th><th>研究人格</th><th>标志性特征</th></tr></thead>
+  <thead><tr><th>报告</th><th>模型 · 工具链</th><th>角色定位</th><th>标志性特征</th></tr></thead>
   <tbody>
-    <tr><td><strong>Cursor × Grok</strong></td><td>Cursor Agent + Canvas</td><td>期刊编辑</td><td>杂志式的决策支持——每期固定 5 个问题，各期之间可直接横向比较。</td></tr>
-    <tr><td><strong>Kimi Agent</strong></td><td>Kimi Agent</td><td>调查记者</td><td>实时行情报价 + 24 条分级引用；数据源中断时，明确标注兜底快照。</td></tr>
-    <tr><td><strong>WorkBuddy</strong></td><td>WorkBuddy Agent</td><td>行业分析师</td><td>粘性的三轴控制条（视角 / 窗口 / 语言）；每个 KPI 与图表即时更新。</td></tr>
-    <tr><td><strong>Gemini</strong></td><td>Gemini 2.5 Flash + Search Grounding</td><td>常驻研究助手</td><td>全栈工作台，内置 AI 问答可重新锚定到所选报告窗口；密钥始终留在服务端。</td></tr>
+    <tr><td><strong>Cursor × Grok</strong></td><td>Grok 4.5 High Fast · Cursor Agent + Canvas</td><td>档案主编</td><td>杂志式的决策支持——每期固定 5 个问题，各期之间可直接横向比较。</td></tr>
+    <tr><td><strong>Kimi Agent</strong></td><td>Kimi K3 Deep Research · Kimi Agent</td><td>深度特稿主笔</td><td>实时行情报价 + 24 条分级引用；数据源中断时，明确标注兜底快照。</td></tr>
+    <tr><td><strong>WorkBuddy</strong></td><td>Deepseek-V4-Pro · WorkBuddy Agent</td><td>研究中控师</td><td>粘性的三轴控制条（视角 / 窗口 / 语言）；每个 KPI 与图表即时更新。</td></tr>
+    <tr><td><strong>Gemini</strong></td><td>Gemini 3.8 Flash · Search Grounding</td><td>战略情报官</td><td>全栈工作台，内置 AI 问答可重新锚定到所选报告窗口；密钥始终留在服务端。</td></tr>
+    <tr><td><strong>Codex</strong></td><td>GPT-6 Astra · OpenAI Codex</td><td>口径守门人</td><td>唯一把「时间窗口语义」写进正文的报告：流量可加总而存量不可、半年比率不等于两季平均，缺数一律留空而非补零。</td></tr>
+    <tr><td><strong>Claude Code</strong></td><td>Opus 5.5 · Claude Code</td><td>舱单校勘员</td><td>唯一为「尚未发布」专设状态的报告：缺口一律写「待发布」而非估算填补，由累计值相减得到的季度数标注「推算」。</td></tr>
   </tbody>
 </table>
-<h2 id="velocortex">🚢 VeloCortex Maritime — 衍生应用</h2>
-<p>研究结束之处，产品由此而生。<strong>VeloCortex Maritime</strong> 是一个全球集装箱追踪指挥中心，它诞生于四份报告中共同浮现的痛点——可视化盲区、滞期费风险盲区，以及冷链失温。</p>
-<p>功能包括：实时 AIS 船舶追踪、港口拥堵热力图、滞期费风险预测、冷链遥测，以及 SheetJS 导出。基于 React 19 + Express 构建，由 Gemini AI 对 IoT 遥测数据进行推理驱动。</p>
+<h2 id="apps-zh">🚢 衍生应用</h2>
+<div class="app">
+  <h3 id="velocortex-maritime-zh">VeloCortex Maritime</h3>
+  <p>研究结束之处，产品由此而生。<strong>VeloCortex Maritime</strong> 是一个全球集装箱追踪指挥中心，它诞生于六份报告中共同浮现的痛点——可视化盲区、滞期费风险盲区，以及冷链失温。</p>
+  <p>功能包括：实时 AIS 船舶追踪、港口拥堵热力图、滞期费风险预测、冷链遥测，以及 SheetJS 导出。基于 React 19 + Express 构建，由 Gemini AI 对 IoT 遥测数据进行推理驱动。</p>
+</div>
+<div class="app">
+  <h3 id="tarifflens-zh">TariffLens</h3>
+  <p class="sub">关税与贸易合规参考台。</p>
+  <p>一个浏览器端的美国进口关税参考台，同样源于这些研究发现：怎么查税率、怎么标记 ADD/CVD、为什么文本交叉引用绝不出数字。它坚守三条硬红线——不做自动归类、文本引用形态绝不输出数字、三层数据分治（快照税率 / 实时公告 / 离线演示），每一层边界都显式标注。</p>
+  <p>功能包括：L1 快照（USITC HTS 2026 rev.9 + Chapter 99）、L2 浏览器直连 Federal Register（失败回退本地快照）、数据龄提示（超过 14 天标朱红 stale）、以及默认折叠、拒绝折算从量 / 复合税率的参考测算。纯静态站点——无需构建、无需服务端。</p>
+</div>
+<div class="app">
+  <h3 id="ipw-zh">计划与品类决策工作台（Integrated Planning Workbench）</h3>
+  <p class="sub">预测擂台 → PSI 决策台 → 品类行动台。</p>
+  <p>面向需求计划员与品类经理的可运行决策原型：三层视图共用同一业务范围与同一份公开零售样本（Mendeley，CC BY 4.0）。七种预测模型在固定的 56 / 28 天切分上并列比拼、不调参；PSI 情景比较 90 / 95 / 98% 安全量假设；品类行动台按 ABC–XYZ 排序并记录人工纳入、暂缓与不采纳的原因。导出标记 <code>DEMO_ACTION_NOT_ORDER</code>——是待复核清单，不是采购单。</p>
+  <p>功能包括：JSON + ES modules 经 HTTP 加载（无需构建、账户或 API key）、源文件 SHA-256 核对、逐日 P / S / I 明细下钻、用虚构记录演示负结果的合成教学案例，以及公开样本缺少可售库存、PO / ETA 与促销执行时直接标注「未提供」。位于本仓库 <code>docs/reports/integrated-planning-workbench/</code>；直接双击 HTML 无法运行，须经本地服务。</p>
+</div>
+<div class="app">
+  <h3 id="icd-zh">库存控制台（Inventory Control Desk）</h3>
+  <p class="sub">库存控制执行层。</p>
+  <p>与上游计划工作台互补：采购订单、在途、On-hand、预警、补货、批次库龄与 E&amp;O 全部读同一份库存快照、同一个指标引擎。基于 UCI Online Retail（id=352，CC BY 4.0）541,909 行真实交易，回放生成 120 SKU × 52 周台账；真实字段与推导字段逐项登记，建议补货量一律标注为演示推导，不是采购单。</p>
+  <p>功能包括：12 个视图；SS / ROP 同时计入需求与交期波动，间歇需求改用 LTD 经验分位数；ABC×XYZ 九宫格定服务水平；供应商实测 OTD 滚动更新 L 与 σ_L；FIFO 批次库龄；E&amp;O 毛额 / 计提 / 净额三口径；源文件 / 数据集 / 规则三类 SHA-256 指纹在浏览器当场复算；14 条局限与 4 条红线默认可见。独立仓库 <a href="https://github.com/SummerPapaya/inventory-control-desk">SummerPapaya/inventory-control-desk</a>，线上地址 <code>summercommences.com/inventory-control-desk/</code>，采用 MIT + NOTICE。</p>
+</div>
+<div class="app">
+  <h3 id="flowlens-zh">履约与承诺归因台（FLOWLENS）</h3>
+  <p class="sub">基于真实订单数据的履约分析台。</p>
+  <p>用 Olist 公开数据集 99,441 笔真实订单，把 9 张关系表按公开 join 规则落成一张订单级事实表，拆解下单 → 审批 → 交承运 → 送达四段周期，把「按时率」拆成承诺缓冲与实际履约两件事。全部指标在浏览器内重新聚合——零外部请求、无 LLM、不冒充实时。</p>
+  <p>功能包括：Wilson 95% 下界 + 最小样本量的异常筛查、承诺窗口 what-if 情景、延迟订单帕累托归因、409 条「卖家州 → 客户州」线路、43 条可勾选核查任务（显著线路 / 数据质量缺口 / SCOR 标准剧本）与 CSV 或打印导出、15 条局限默认展开。结论照实：93.22% 的按时率主要来自中位 24 天的宽松承诺缓冲，而非履约能力；承诺收紧到 7 天时按时率只剩 31.81%。位于本仓库 <code>docs/reports/flowlens/</code>。</p>
+</div>
 <h2>🚀 快速开始</h2>
 <p>克隆作品集网站并在本地启动——无需构建步骤：</p>
 <pre><code># 克隆本仓库
 git clone https://github.com/SummerPapaya/supply-chain-portfolio.git
-cd supply-chain-portfolio/site
+cd supply-chain-portfolio
 
-# 启动静态站点
-python3 -m http.server 8000
+# 启动静态站点（站点位于 docs/ 目录）
+python3 -m http.server 8000 --directory docs
 
 # 在浏览器中打开
 # → http://localhost:8000</code></pre>
-<p>每份报告的仪表盘位于 <code>reports/</code> 目录下，可从作品集首页在新标签页中打开。</p>
+<p>每份报告的仪表盘位于 <code>docs/reports/&lt;名称&gt;/</code> 目录下，可从作品集首页在新标签页中打开。五份自包含单文件报告（cursorgrok / kimiagent / workbuddy / codex / claudecode）完全离线可用；Gemini 报告、VeloCortex 衍生应用、<strong>计划与品类决策工作台</strong> 与 <strong>FLOWLENS</strong> 需要通过本地服务访问（JSON / 事实表加载）。<strong>TariffLens</strong> 与 <strong>库存控制台</strong> 是独立、完全静态的站点，分别部署于 <code>summercommences.com/tarifflens/</code> 与 <code>summercommences.com/inventory-control-desk/</code>；首页直接外链，不在本仓库保留第二份副本。</p>
 <h2>📁 项目结构</h2>
-<div class="tree">
-<span class="dir">site/</span>
-├── <span class="file">index.html</span>              <span class="cmt"># 作品集首页（封面、雷达、对比、卡片）</span>
-├── <span class="file">radar-data.json</span>         <span class="cmt"># 每日雷达数据（内嵌快照 + 可覆盖源）</span>
-├── <span class="dir">reports/</span>
-│   ├── <span class="dir">cursorgrok/</span>           <span class="cmt"># Cursor × Grok — 静态 HTML 仪表盘</span>
-│   ├── <span class="dir">kimiagent/</span>            <span class="cmt"># Kimi Agent — 单文件 HTML + D3.js</span>
-│   ├── <span class="dir">workbuddy/</span>            <span class="cmt"># WorkBuddy — 单页 HTML + Chart.js</span>
-│   ├── <span class="dir">gemini/</span>               <span class="cmt"># Gemini — React 19 构建（静态）</span>
-│   └── <span class="dir">velocortex/</span>           <span class="cmt"># VeloCortex Maritime — React 19 构建（静态）</span>
-├── <span class="file">.gitignore</span>
-└── <span class="file">README.md</span>
-</div>
+<div class="tree"><span class="dir">docs/</span>                        <span class="cmt"># GitHub Pages 站点根目录</span>
+├── index.html               <span class="cmt"># 作品集首页（封面、雷达、对比、卡片）</span>
+├── radar-data.json          <span class="cmt"># 每周雷达数据（内嵌快照 + 可覆盖源）</span>
+├── reports/
+│   ├── cursorgrok/          <span class="cmt"># Cursor × Grok — 静态 HTML 仪表盘</span>
+│   ├── kimiagent/           <span class="cmt"># Kimi Agent — 单文件 HTML + D3.js</span>
+│   ├── workbuddy/           <span class="cmt"># WorkBuddy — 单页 HTML + Chart.js</span>
+│   ├── codex/               <span class="cmt"># Codex — 离线双语 HTML + 原生 SVG 图表</span>
+│   ├── claudecode/          <span class="cmt"># Claude Code — 单文件双语 HTML，待发布 / 推算数据纪律</span>
+│   ├── gemini/              <span class="cmt"># Gemini — React 19 构建（静态）</span>
+│   ├── velocortex/          <span class="cmt"># VeloCortex Maritime — React 19 构建（静态）</span>
+│   ├── integrated-planning-workbench/  <span class="cmt"># 计划与品类决策工作台 — 预测 / PSI / 品类行动</span>
+│   └── flowlens/            <span class="cmt"># FLOWLENS — Olist 订单事实表，浏览器内聚合</span>
+│                            <span class="cmt"># （TariffLens → SummerPapaya/tarifflens；库存控制台 →</span>
+│                            <span class="cmt">#  SummerPapaya/inventory-control-desk。二者仅外链，不保留本地副本。）</span>
+├── learning/                <span class="cmt"># 内嵌的 CSCP 与 Six Sigma 知识图谱</span>
+└── assets/                  <span class="cmt"># 封面 SVG、卡片幕布预览</span>
+
+scripts/                     <span class="cmt"># 雷达数据刷新 + 飞书自动入库</span>
+assets/                      <span class="cmt"># README 封面 SVG（用于仓库根目录）</span>
+README.md / README.zh-cn.md  <span class="cmt"># 中英双语作品集说明</span>
+README-preview.html          <span class="cmt"># 本 README 的独立 HTML 预览</span></div>
 <h2>🛠 技术栈</h2>
 <ul>
   <li><strong>作品集网站</strong> — 原生 HTML/CSS/JS，零依赖，零构建步骤</li>
-  <li><strong>Cursor × Grok / Kimi / WorkBuddy 报告</strong> — 自包含单文件 HTML</li>
+  <li><strong>Cursor × Grok / Kimi / WorkBuddy / Codex / Claude Code 报告</strong> — 自包含单文件 HTML</li>
   <li><strong>Gemini / VeloCortex 应用</strong> — React 19 + Vite，构建为静态资源</li>
-  <li><strong>数据来源</strong> — GSCPI、Drewry WCI、SCFI、WTO、纽约联储、UNCTAD、中国海关等（25+ 机构）</li>
+  <li><strong>TariffLens 应用</strong> — 原生 HTML/CSS/JS，零依赖、零构建（独立仓库：SummerPapaya/tarifflens）</li>
+  <li><strong>计划与品类决策工作台 / FLOWLENS 应用</strong> — 原生 HTML/CSS/JS，浏览器内聚合，零构建（位于 <code>docs/reports/</code>）</li>
+  <li><strong>库存控制台应用</strong> — 原生 HTML/CSS/JS + 单一指标引擎，12 个视图（独立仓库：SummerPapaya/inventory-control-desk，MIT + NOTICE）</li>
+  <li><strong>数据来源</strong> — GSCPI、Drewry WCI、SCFI、WTO、纽约联储、UNCTAD、中国海关、IATA、工信部、国家统计局、SEMI、ACEA 等（25+ 机构）</li>
 </ul>
 <h2>📄 许可证</h2>
-<p>MIT 许可证——详见 <code>LICENSE</code>。报告内容源自公开报道；每个数据点的原始引用请参见对应出处。</p>
+<p><strong>© 2026 SummerPapaya（Summer Li）</strong> — <a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a>。</p>
+<p>本站原创内容（页面设计、代码、雷达汇编、分析文案与可视化）采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans">CC BY-NC-ND 4.0</a> 许可：须署名、禁止商用、禁止改编。详见 <code>LICENSE</code>。第三方素材与各报告页自带的许可不受本许可覆盖，见 <code>NOTICE</code>，其原有许可对相应素材优先适用。雷达信息源自公开报道，每个数据点的原始引用请参见对应出处。</p>
 <hr class="hr">
-<p align="center"><em>作为一个持续演进的实验而构建：一个命题，四种 AI 思维，一个开放的仓库。</em><br><a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a></p>
+<p class="center"><em>作为一个持续演进的实验而构建：一个命题，六种 AI 思维，一个开放的仓库。</em><br><a href="https://github.com/SummerPapaya">github.com/SummerPapaya</a> · © 2026 SummerPapaya（Summer Li）· CC BY-NC-ND 4.0</p>
 </div>
 
 </div>
 
 <div class="ftr">
-  Supply Chain AI Research · 2026 · This is a local README preview — nothing has been pushed.
+  Supply Chain Portfolio · 2026 · Standalone preview of README.md / README.zh-cn.md
 </div>
 
 <script>

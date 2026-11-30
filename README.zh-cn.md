@@ -100,12 +100,12 @@ docs/                        # GitHub Pages 站点根目录
 │                             # （TariffLens → SummerPapaya/tarifflens；库存控制台 →
 │                             #  SummerPapaya/inventory-control-desk。二者仅外链，不保留本地副本。）
 ├── learning/                # 内嵌的 CSCP 与 Six Sigma 知识图谱
-├── assets/                  # 封面 SVG、卡片幕布预览
-└── README-preview.html      # 本 README 的独立 HTML 预览
+└── assets/                  # 封面 SVG、卡片幕布预览
 
 scripts/                     # 雷达数据刷新 + 飞书自动入库
 assets/                      # README 封面 SVG（用于仓库根目录）
 README.md / README.zh-cn.md  # 中英双语作品集说明
+README-preview.html          # 本 README 的独立 HTML 预览（仓库根目录）
 ```
 
 ## 🛠 技术栈

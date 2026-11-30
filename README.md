@@ -100,12 +100,12 @@ docs/                        # GitHub Pages site root
 │                             # (TariffLens → SummerPapaya/tarifflens; Inventory Control Desk →
 │                             #  SummerPapaya/inventory-control-desk. Both linked out, no local copy.)
 ├── learning/                # Embedded CSCP & Six Sigma knowledge graphs
-├── assets/                  # Hero SVGs, card curtain previews
-└── README-preview.html      # Standalone HTML preview of this README
+└── assets/                  # Hero SVGs, card curtain previews
 
 scripts/                     # Radar data refresh + Feishu auto-AI entry
 assets/                      # README hero SVGs (used at repo root)
 README.md / README.zh-cn.md  # Bilingual portfolio documentation
+README-preview.html          # Standalone HTML preview of this README (repo root)
 ```
 
 ## 🛠 Tech Stack
