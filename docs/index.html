@@ -30,6 +30,13 @@
 <meta name="twitter:title" content="AI 多模型视角下的全球供应链洞察研究" />
 <meta name="twitter:description" content="用不同 AI 模型与 Agent 工具制作的供应链行业研究对比、每周供应链雷达与衍生应用作品集" />
 <meta name="twitter:image" content="https://supply-chain-lab.summercommences.com/og-cover.png" />
+<!-- 双语独立索引：中文为默认页，英文用 ?lang=en 作为独立 URL；hreflang 告诉搜索引擎二者是同一内容的不同语言版本 -->
+<link rel="canonical" href="https://supply-chain-lab.summercommences.com/" />
+<link rel="alternate" hreflang="zh-CN" href="https://supply-chain-lab.summercommences.com/" />
+<link rel="alternate" hreflang="en" href="https://supply-chain-lab.summercommences.com/?lang=en" />
+<link rel="alternate" hreflang="x-default" href="https://supply-chain-lab.summercommences.com/" />
+<!-- robots.txt 由 Cloudflare 托管、无法在仓库内加 Sitemap 指令；这里给出可被发现的站点地图入口 -->
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://supply-chain-lab.summercommences.com/sitemap.xml" />
 <!-- 版权与许可：静态标签，爬虫 / 网页存档不执行 JS 也能读到，是权利人留痕的第一层 -->
 <meta name="author" content="SummerPapaya (Summer Li) — https://github.com/SummerPapaya" />
 <meta name="copyright" content="Copyright © 2026 SummerPapaya (Summer Li). Original content: CC BY-NC-ND 4.0." />
@@ -1252,6 +1259,28 @@
   setTimeout(function () {
     if (!document.querySelector('.reveal.in')) d.classList.remove('js-ready');
   }, 2500);
+})();
+</script>
+<script>
+/* 早期语言修正：直接访问 ?lang=en 时，在主脚本之前就把 lang/title/description/og/twitter/canonical
+   改成英文，让不执行 JS 的爬虫与链接预览也能拿到英文页元信息；主脚本的 applyLang 会再做一次，保持一致。 */
+(function () {
+  var p = new URLSearchParams(location.search).get('lang');
+  if (p !== 'en') return;
+  var d = document, root = d.documentElement, BASE = 'https://supply-chain-lab.summercommences.com/';
+  root.lang = 'en';
+  d.title = 'Global Supply Chain Intelligence Through Multiple AI Models | Research Index';
+  var DESC = 'A portfolio of AI multi-model supply-chain research: six independent reports on one brief, a weekly cross-verified radar, and spin-off applications.';
+  var OG = 'Global Supply Chain Intelligence Through Multiple AI Models';
+  function set(sel, attr, val) { var el = d.head.querySelector(sel); if (el) el.setAttribute(attr, val); }
+  set('meta[name="description"]', 'content', DESC);
+  set('meta[property="og:title"]', 'content', OG);
+  set('meta[property="og:description"]', 'content', DESC);
+  set('meta[property="og:url"]', 'content', BASE + '?lang=en');
+  set('meta[property="og:locale"]', 'content', 'en_US');
+  set('meta[name="twitter:title"]', 'content', OG);
+  set('meta[name="twitter:description"]', 'content', DESC);
+  set('link[rel="canonical"]', 'href', BASE + '?lang=en');
 })();
 </script>
 </head>
@@ -3526,6 +3555,42 @@
       a.href = base + (base.indexOf('?') === -1 ? '?' : '&') + 'lang=' + lp;
     });
   }
+  /* 语言页元信息：让 ?lang=en 成为可独立索引的英文 URL（canonical / og / twitter / description 随语言切换） */
+  const SITE_BASE = 'https://supply-chain-lab.summercommences.com/';
+  const SEO = {
+    'zh-CN': {
+      title: 'AI 多模型视角下的全球供应链洞察研究 | Supply Chain AI Research Index',
+      desc: '用不同 AI 模型与 Agent 工具制作的供应链行业研究对比、每周供应链雷达与衍生应用作品集',
+      og: 'AI 多模型视角下的全球供应链洞察研究', locale: 'zh_CN', url: SITE_BASE
+    },
+    en: {
+      title: 'Global Supply Chain Intelligence Through Multiple AI Models | Research Index',
+      desc: 'A portfolio of AI multi-model supply-chain research: six independent reports on one brief, a weekly cross-verified radar, and spin-off applications.',
+      og: 'Global Supply Chain Intelligence Through Multiple AI Models', locale: 'en_US', url: SITE_BASE + '?lang=en'
+    }
+  };
+  function syncSeo(lang) {
+    const s = SEO[lang] || SEO['zh-CN'];
+    document.title = s.title;
+    const set = (sel, attr, val) => { const el = document.head.querySelector(sel); if (el) el.setAttribute(attr, val); };
+    set('meta[name="description"]', 'content', s.desc);
+    set('meta[property="og:title"]', 'content', s.og);
+    set('meta[property="og:description"]', 'content', s.desc);
+    set('meta[property="og:url"]', 'content', s.url);
+    set('meta[property="og:locale"]', 'content', s.locale);
+    set('meta[name="twitter:title"]', 'content', s.og);
+    set('meta[name="twitter:description"]', 'content', s.desc);
+    set('link[rel="canonical"]', 'href', s.url);
+  }
+  /* URL 与语言同步：?lang=en 可直达 / 分享；切回中文时去掉参数，保留其它查询参数与 hash */
+  function syncLangUrl(lang) {
+    try {
+      const u = new URL(location.href);
+      if (lang === 'en') u.searchParams.set('lang', 'en');
+      else u.searchParams.delete('lang');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (_) { /* file:// 或受限环境下 replaceState 不可用，静默降级 */ }
+  }
   function applyLang(lang) {
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
@@ -3539,9 +3604,8 @@
     syncRadarDate();   // 语言切换会重写含日期的文案，需重算；renderRadar 无数据时会提前返回
     if (typeof renderArchiveMenu === 'function') renderArchiveMenu();
     syncReportLinks(lang);
-    document.title = lang === 'en'
-      ? 'Global Supply Chain Intelligence Through Multiple AI Models | Research Index'
-      : 'AI 多模型视角下的全球供应链洞察研究 | Supply Chain AI Research Index';
+    syncSeo(lang);
+    syncLangUrl(lang);
     if (langZh) langZh.classList.toggle('on', lang === 'zh-CN');
     if (langEn) langEn.classList.toggle('on', lang === 'en');
     store.set('sc-lang', lang);
@@ -3730,7 +3794,10 @@
   // 否则：访客上次选了英文（localStorage 的 sc-lang = en）时，首次就以英文运行，
   // 中文原文永远不会被记录，此后点「中文」因 dataset.zh 为 null 而切不回来。
   document.querySelectorAll('[data-i18n]').forEach(el => { el.dataset.zh = el.innerHTML; });
-  applyLang(store.get('sc-lang') || 'zh-CN');
+  // 语言优先级：URL 参数 > localStorage。?lang=en 直达英文独立页；?lang=zh 或根路径走中文。
+  const urlLang = new URLSearchParams(location.search).get('lang');
+  const initialLang = urlLang === 'en' ? 'en' : urlLang === 'zh' ? 'zh-CN' : (store.get('sc-lang') || 'zh-CN');
+  applyLang(initialLang);
   /* 衍生应用卡片折叠：点展开按钮切换 is-collapsed，并同步 aria-expanded（按钮文案由 CSS 按 lang/状态驱动，不碰 I18N 字典） */
   document.querySelectorAll('.app-toggle').forEach(btn => {
     btn.addEventListener('click', () => {
